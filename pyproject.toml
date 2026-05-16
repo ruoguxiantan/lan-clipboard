@@ -4,6 +4,12 @@ version = "0.1.0"
 description = "A local-network shared clipboard web app."
 readme = "README.md"
 requires-python = ">=3.12"
+license = "MIT"
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+]
 dependencies = [
     "fastapi>=0.115.0",
     "jinja2>=3.1.0",

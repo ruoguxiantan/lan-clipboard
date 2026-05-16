@@ -2,4 +2,5 @@
 .pytest_cache/
 __pycache__/
 *.py[cod]
+dist/
 .DS_Store

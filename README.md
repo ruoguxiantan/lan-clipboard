@@ -125,6 +125,10 @@ lan-clipboard/
 uv run pytest
 ```
 
+## License
+
+MIT License. See [LICENSE](LICENSE).
+
 ## Notes
 
 This project is designed for trusted local networks. The optional token is a lightweight access guard, not a replacement for a full authentication system.
