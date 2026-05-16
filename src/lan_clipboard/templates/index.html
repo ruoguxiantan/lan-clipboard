@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LAN Clipboard</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div>
+          <h1>LAN Clipboard</h1>
+          <p id="status">Connecting</p>
+        </div>
+        <span id="revision" class="revision">rev 0</span>
+      </header>
+
+      <section class="workspace">
+        <textarea
+          id="clipboard-text"
+          spellcheck="false"
+          placeholder="Paste text here"
+        ></textarea>
+        <div class="actions">
+          <button id="save-button" type="button">Save</button>
+          <button id="copy-button" type="button">Copy</button>
+          <button id="clear-button" type="button">Clear</button>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      window.LAN_CLIPBOARD_TOKEN = "{{ token }}";
+    </script>
+    <script src="/static/app.js"></script>
+  </body>
+</html>
+
